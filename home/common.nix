@@ -127,7 +127,7 @@
     terminal = "tmux-256color";
     # use the terminal's ANSI colours for the status bar (tmux 3.8+)
     extraConfig = ''
-      set -g theme terminal
+      set -gq theme terminal
     '';
   };
 
