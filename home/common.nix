@@ -123,6 +123,9 @@
     # use the terminal's ANSI colours for the status bar (tmux 3.8+)
     extraConfig = ''
       set -gq theme terminal
+      # let Pi tell Shift+Enter / Ctrl+Enter apart from Enter (tmux >= 3.5; -q ignores older tmux)
+      set -gq extended-keys on
+      set -gq extended-keys-format csi-u
     '';
   };
 
