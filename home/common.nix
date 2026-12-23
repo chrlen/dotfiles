@@ -33,11 +33,6 @@
     conf = "nvim ~/git/nixos";
     cnf = "nvim ~/git/nixos";
 
-    # poetry
-    pea = "poetry env activate";
-    pi = "poetry install";
-    pr = "poetry run";
-
     # glab
     glrl = "glab repo list";
     glrcr = "glab repo create";
