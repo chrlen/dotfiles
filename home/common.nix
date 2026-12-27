@@ -44,7 +44,6 @@
 
   home.packages = [
     pkgs.glab
-    pkgs.ranger
     pkgs.w3m
     pkgs.tea
   ];
